@@ -42,6 +42,8 @@ The following policies are maintained in this folder:
 - **[Branch Protection](policies/BRANCH_PROTECTION.md)** — protected branches,
   required checks and approvals, and override rules for the TeachLink Web
   repository.
+- **[Vulnerability Remediation SLA](policies/VULN_SLA.md)** — severity targets,
+  deadline measurement, and escalation when remediation is overdue.
 
 ## Contributing to governance
 
